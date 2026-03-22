@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avichal Kumar | AI Portfolio</title>
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Three.js for 3D brain -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Avichal</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#certifications" class="nav-link">Certificates</a></li>
+                <li><a href="#training" class="nav-link">Training</a></li>
+                <li><a href="#activities" class="nav-link">Activities</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="image-wrapper glass-panel">
+                <!-- Instructions: Place your profile.jpg in the same folder -->
+                <img src="profile.jpeg" alt="Avichal Kumar" class="profile-img">
+                <div class="image-overlay"></div>
+            </div>
+            <h1 class="hero-title">Hi, I'm <span class="highlight">Avichal Kumar</span></h1>
+            <p class="hero-subtitle">Computer Science Student | AI Developer | Data Science Enthusiast</p>
+            <div class="hero-cta">
+                <a href="https://drive.google.com/file/d/1kUw_nPMkS6BFzrsTbXjZmw-_8Bt3sz61/view?usp=sharing"
+                    target="_blank" class="btn primary">
+                    <i class="fas fa-download"></i> Download Resume
+                </a>
+                <a href="#contact" class="btn secondary">
+                    <i class="fas fa-paper-plane"></i> Contact Me
+                </a>
+            </div>
+        </div>
+        <div id="brain-container" class="brain-container"></div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+            <p>Scroll Down</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section reveal">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-paragraph">I'm a passionate Computer Science student at Lovely Professional
+                        University with a deep fascination for Artificial Intelligence and Data Science. My journey in
+                        tech is driven by the desire to build intelligent systems that solve real-world problems.</p>
+                    <p class="about-paragraph">I specialize in developing AI-powered applications, from real-time
+                        opportunity intelligence platforms to emotion-based music recommendation systems. My experience
+                        spans machine learning, natural language processing, and computer vision.</p>
+                    <p class="about-paragraph">Beyond coding, I'm a hackathon finalist and actively contribute as a Data
+                        Analyzer for an NGO, using my skills to create social impact through technology.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">2+</div>
+                        <div class="stat-label">Years Coding</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">3+</div>
+                        <div class="stat-label">Projects</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">3</div>
+                        <div class="stat-label">Certifications</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">2+</div>
+                        <div class="stat-label">Hackathons</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section reveal">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2023 - Present</div>
+                    <div class="timeline-content">
+                        <h3>Lovely Professional University</h3>
+                        <p>BTech Computer Science Engineering</p>
+                        <p class="timeline-grade">CGPA: 6.30</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2021 - 2022</div>
+                    <div class="timeline-content">
+                        <h3>Regional Secondary School</h3>
+                        <p>Intermediate (12th) - Science</p>
+                        <p class="timeline-grade">Percentage: 72%</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2019 - 2020</div>
+                    <div class="timeline-content">
+                        <h3>I S Public School</h3>
+                        <p>Matriculation (10th)</p>
+                        <p class="timeline-grade">Percentage: 70%</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section reveal">
+        <div class="container">
+            <h2 class="section-title">Skills & Technologies</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3 class="skill-category-title"><i class="fas fa-code"></i> Programming Languages</h3>
+                    <div class="skill-items">
+                        <div class="skill-item" data-level="90"><span>Python</span></div>
+                        <div class="skill-item" data-level="85"><span>C++</span></div>
+                        <div class="skill-item" data-level="80"><span>Java</span></div>
+                        <div class="skill-item" data-level="75"><span>JavaScript</span></div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="skill-category-title"><i class="fas fa-cubes"></i> Frameworks & Libraries</h3>
+                    <div class="skill-items">
+                        <div class="skill-item" data-level="85"><span>Django/Flask</span></div>
+                        <div class="skill-item" data-level="80"><span>React/Node.js</span></div>
+                        <div class="skill-item" data-level="75"><span>TensorFlow</span></div>
+                        <div class="skill-item" data-level="80"><span>OpenCV</span></div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="skill-category-title"><i class="fas fa-brain"></i> AI & Data Science</h3>
+                    <div class="skill-items">
+                        <div class="skill-item" data-level="85"><span>Machine Learning</span></div>
+                        <div class="skill-item" data-level="80"><span>NLP</span></div>
+                        <div class="skill-item" data-level="75"><span>Computer Vision</span></div>
+                        <div class="skill-item" data-level="85"><span>Pandas/NumPy</span></div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="skill-category-title"><i class="fas fa-tools"></i> Tools & Platforms</h3>
+                    <div class="skill-items">
+                        <div class="skill-item" data-level="90"><span>Git/GitHub</span></div>
+                        <div class="skill-item" data-level="85"><span>Web Scraping</span></div>
+                        <div class="skill-item" data-level="80"><span>REST APIs</span></div>
+                        <div class="skill-item" data-level="75"><span>SQL</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section reveal">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&q=80&w=400&h=200"
+                            alt="Ivy League Platform"
+                            onerror="this.src='https://placehold.co/400x200/1e293b/38bdf8?text=Ivy+League+Platform'">
+                        <div class="project-overlay">
+                            <a href="https://github.com/AviK9835/PY_Project1" target="_blank" class="project-link"><i
+                                    class="fab fa-github"></i> View Code</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Ivy League Opportunity Platform</h3>
+                        <p>Real-time AI platform that discovers global academic opportunities using web scraping and
+                            NLP-based recommendation system. Features auto-application engine with InCoScore ranking.
+                        </p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Django</span>
+                            <span>NLP</span>
+                            <span>Web Scraping</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=400&h=200"
+                            alt="Campus Management"
+                            onerror="this.src='https://placehold.co/400x200/1e293b/38bdf8?text=AI+Campus+System'">
+                        <div class="project-overlay">
+                            <a href="https://github.com/AviK9835/PY_Project2" target="_blank" class="project-link"><i
+                                    class="fab fa-github"></i> View Code</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>AI Campus Management System</h3>
+                        <p>Smart attendance system with face recognition using OpenCV, real-time faculty monitoring, and
+                            automated absentee detection with instant notifications.</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>OpenCV</span>
+                            <span>Flask</span>
+                            <span>SQL</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=400&h=200"
+                            alt="Music Mood Recommender"
+                            onerror="this.src='https://placehold.co/400x200/1e293b/38bdf8?text=AI+Music+Recommender'">
+                        <div class="project-overlay">
+                            <a href="https://github.com/AviK9835/AI-music-Mood-Recommender" target="_blank"
+                                class="project-link"><i class="fab fa-github"></i> View Code</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>AI Music Mood Recommender</h3>
+                        <p>Real-time emotion recognition using facial analysis and sentiment NLP, integrated with Gemini
+                            API for dynamic playlist generation based on emotional state.</p>
+                        <div class="project-tech">
+                            <span>TensorFlow</span>
+                            <span>OpenCV</span>
+                            <span>NLP</span>
+                            <span>Gemini API</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Certifications Section - FIXED: Now supports both .png and .jpg with fallbacks -->
+    <section id="certifications" class="section reveal">
+        <div class="container">
+            <h2 class="section-title">Certifications</h2>
+            <div class="cert-grid">
+                <div class="cert-card">
+                    <div class="cert-image">
+                        <img src="assets/infosys.png" alt="Infosys Certification"
+                            onerror="this.onerror=null; this.src='assets/infosys.jpg'; this.onerror=function(){this.src='https://via.placeholder.com/300x200/1e293b/38bdf8?text=Infosys+GenAI';}">
+                    </div>
+                    <div class="cert-content">
+                        <h3>Master Generative AI</h3>
+                        <p>Infosys</p>
+                        <span class="cert-date">August 2025</span>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-image">
+                        <img src="assets/nptel.png" alt="NPTEL Certification"
+                            onerror="this.onerror=null; this.src='assets/nptel.jpg'; this.onerror=function(){this.src='https://via.placeholder.com/300x200/1e293b/38bdf8?text=NPTEL+Cloud';}">
+                    </div>
+                    <div class="cert-content">
+                        <h3>Cloud Computing</h3>
+                        <p>NPTEL IIT Kharagpur</p>
+                        <span class="cert-date">April 2025</span>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-image">
+                        <img src="assets/pathshala.png" alt="CSE Pathshala"
+                            onerror="this.onerror=null; this.src='assets/pathshala.jpg'; this.onerror=function(){this.src='https://via.placeholder.com/300x200/1e293b/38bdf8?text=CSE+Pathshala';}">
+                    </div>
+                    <div class="cert-content">
+                        <h3>C++ OOP & DSA</h3>
+                        <p>CSE Pathshala</p>
+                        <span class="cert-date">August 2025</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Training Section -->
+    <section id="training" class="section reveal">
+        <div class="container">
+            <h2 class="section-title">Training & Workshops</h2>
+            <div class="training-card">
+                <div class="training-header">
+                    <h3>Python Data Science & Machine Learning</h3>
+                    <span class="training-date">Jan 2026 - Feb 2026</span>
+                </div>
+                <ul class="training-list">
+                    <li><i class="fas fa-check-circle"></i> Data preprocessing and exploratory data analysis (EDA)</li>
+                    <li><i class="fas fa-check-circle"></i> Data visualization with Matplotlib and Seaborn</li>
+                    <li><i class="fas fa-check-circle"></i> Predictive modeling with Scikit-learn</li>
+                    <li><i class="fas fa-check-circle"></i> Feature engineering and model evaluation</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Activities Section -->
+    <section id="activities" class="section reveal">
+        <div class="container">
+            <h2 class="section-title">Extracurricular Activities</h2>
+            <div class="activities-grid">
+                <div class="activity-item">
+                    <div class="activity-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <div class="activity-content">
+                        <h3>Data Analyzer</h3>
+                        <p>Madhubani Painting Local NGO - Analyze sales data and optimize distribution strategies</p>
+                        <span class="activity-date">June 2025 - Present</span>
+                    </div>
+                </div>
+                <div class="activity-item">
+                    <div class="activity-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <div class="activity-content">
+                        <h3>Binary Blitz Hackathon</h3>
+                        <p>Finalist - Developed innovative solution for campus navigation</p>
+                        <span class="activity-date">January 2024</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section reveal">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p><a href="tel:+919835406446">+91-9835406446</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="mailto:avichalk31@gmail.com">avichalk31@gmail.com</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-github"></i>
+                        <div>
+                            <h4>GitHub</h4>
+                            <p><a href="https://github.com/Avik9835" target="_blank">github.com/Avik9835</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-linkedin"></i>
+                        <div>
+                            <h4>LinkedIn</h4>
+                            <p><a href="https://www.linkedin.com/in/avichalkumar98/"
+                                    target="_blank">linkedin.com/in/avichal-kumar</a></p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn primary">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Avichal Kumar. All rights reserved.</p>
+            <div class="social-links">
+                <a href="https://github.com/Avik9835" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/avichalkumar98/" target="_blank"><i
+                        class="fab fa-linkedin"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
